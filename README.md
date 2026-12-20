@@ -18,6 +18,24 @@ This repository is my effort to preserve, document and showcase that work. Its t
 
 My goal is to make the development process, research outcomes and technical design accessible as part of my professional portfolio, while respecting the rights of my collaborators and third-party asset creators.
 
+## Original application gallery
+
+These five screenshots were previously shared on my [LinkedIn project portfolio](https://www.linkedin.com/in/mpabonr/) and show the original M.A.R.T.H.A. application, not the reconstructed Unity starter.
+
+![M.A.R.T.H.A. Beta 1.8 main menu with VR and AR modes](docs/martha-main-menu.jpg)
+
+*Main menu — access to the virtual and augmented reality experiences.*
+
+| Virtual workbench | Simulated hospital room |
+| --- | --- |
+| ![Biomedical workbench with medical equipment and training resources](docs/martha-workbench.jpg) | ![Virtual hospital room with a patient bed and instructional video panel](docs/martha-virtual-room.jpg) |
+
+| Interactive equipment inspection | Augmented reality tablet |
+| --- | --- |
+| ![Virtual equipment inspection using interactive tools](docs/martha-equipment-interaction.jpg) | ![AR tablet interface with service manual and hand tracking](docs/martha-ar-tablet.jpg) |
+
+These screenshots are provided as portfolio documentation. Visible institutional marks, equipment models and third-party materials remain subject to their respective rights; the underlying resources and manuals are not included.
+
 ## Published research & original screenshots
 
 **Plataforma de capacitación en mantenimiento preventivo de equipos médicos con realidad mixta en Meta Quest**
@@ -31,7 +49,7 @@ My goal is to make the development process, research outcomes and technical desi
 | Main menu, virtual biomedical laboratory, video player and manual viewer | [Figure 2 — page 75](https://revistatecnologiadigital.com/pdf/15_03_007_plataforma_capacitaci%C3%B3n_mantenimiento_preventivo_equipos_medicos_realidad_mixta_Meta_Quest.pdf#page=5) |
 | Mixed-reality passthrough interface | [Figure 3 — page 76](https://revistatecnologiadigital.com/pdf/15_03_007_plataforma_capacitaci%C3%B3n_mantenimiento_preventivo_equipos_medicos_realidad_mixta_Meta_Quest.pdf#page=6) |
 
-The figures show the original 2025 application, not the recovered desktop starter. The PDF and figures remain hosted by the journal; this repository links to them rather than redistributing copies.
+The figures show the original 2025 application, not the recovered desktop starter. The official PDF and its numbered figures remain hosted by the journal; this repository links to them rather than redistributing copies of the publication.
 
 ## What I developed
 
