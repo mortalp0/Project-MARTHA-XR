@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If referencing the original research, cite the preferred citation."
+title: "Project M.A.R.T.H.A. — Mixed Reality for Biomedical Training"
+type: software
+authors:
+  - given-names: Manuel Eduardo
+    family-names: Pabón Rodrigo
+preferred-citation:
+  type: article
+  title: "Plataforma de capacitación en mantenimiento preventivo de equipos médicos con realidad mixta en Meta Quest"
+  authors:
+    - {given-names: Manuel Eduardo, family-names: Pabón Rodrigo}
+    - {given-names: Norberto, family-names: Urbina Brito}
+    - {given-names: María de Lourdes, family-names: Corzo Cuesta}
+    - {given-names: Christian Roberto, family-names: Ibáñez Nangüelú}
+    - {given-names: Diana Paulina, family-names: Martínez Cancino}
+    - {given-names: José Octavio, family-names: Vázquez Buenos Aires}
+    - {given-names: Georgina, family-names: Hernández Santiz}
+    - {given-names: Dorian Alberto, family-names: Ibáñez Nangüelú}
+    - {given-names: Roberto, family-names: Ibáñez Córdova}
+    - {given-names: Jorge Alberto, family-names: Rodríguez Ramírez}
+  journal: "Revista Tecnología Digital"
+  year: 2025
+  volume: 15
+  issue: 3
+  start: 71
+  end: 82
