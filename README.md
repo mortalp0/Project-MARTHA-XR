@@ -6,6 +6,20 @@ A university research project by **Manuel Eduardo Pabón Rodrigo**, first and co
 
 M.A.R.T.H.A. explores the use of immersive training to improve access to biomedical equipment manuals, videos and interactive learning resources. The original application was designed for Meta Quest 3S in Unity, with complementary VR and passthrough AR experiences.
 
+## Published research & original screenshots
+
+**Plataforma de capacitación en mantenimiento preventivo de equipos médicos con realidad mixta en Meta Quest**  
+*Revista Tecnología Digital*, Vol. 15, No. 3 (2025), pp. 71–82 · ISSN 2007-9400.
+
+**[Read the full scientific article (official PDF)](https://revistatecnologiadigital.com/pdf/15_03_007_plataforma_capacitaci%C3%B3n_mantenimiento_preventivo_equipos_medicos_realidad_mixta_Meta_Quest.pdf)**
+
+| Original application | View the published screenshots |
+| --- | --- |
+| Main menu, virtual biomedical laboratory, video player and manual viewer | [Figure 2 — page 75](https://revistatecnologiadigital.com/pdf/15_03_007_plataforma_capacitaci%C3%B3n_mantenimiento_preventivo_equipos_medicos_realidad_mixta_Meta_Quest.pdf#page=5) |
+| Mixed-reality passthrough interface | [Figure 3 — page 76](https://revistatecnologiadigital.com/pdf/15_03_007_plataforma_capacitaci%C3%B3n_mantenimiento_preventivo_equipos_medicos_realidad_mixta_Meta_Quest.pdf#page=6) |
+
+The figures show the original 2025 application, not the recovered desktop starter. The PDF and figures remain hosted by the journal; this repository links to them rather than redistributing copies.
+
 ## What I developed
 
 - A VR laboratory with interactive equipment models, audio guidance and multimedia access.
