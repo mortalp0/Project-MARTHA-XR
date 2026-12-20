@@ -72,6 +72,18 @@ Four original compiled scenes were identified in the APK. The graph summarizes t
 - [Setup and testing instructions](docs/getting-started.md)
 - [Credits and resource rights](docs/credits.md)
 
+## Open to collaboration and student mentorship
+
+I am sharing this project not only to document my academic work, but also to contribute to the continued development of biomedical research and emerging technologies. I am open to collaborating with students, researchers and developers interested in applying augmented reality, virtual reality and mixed reality to biomedical engineering.
+
+If you are working on a university project, a research initiative or an application in this field, I would be happy to share my experience, offer guidance where I can, and exchange ideas about development, implementation and research. My goal is to help others build on these technologies and encourage innovation in biomedical engineering.
+
+Feel free to contact me directly:
+
+- [LinkedIn — Eduardo Pabón](https://www.linkedin.com/in/mpabonr/)
+- [Email — manuel.pabonr@outlook.com](mailto:manuel.pabonr@outlook.com)
+- [GitHub — @mortalp0](https://github.com/mortalp0)
+
 ### Status
 
 This is a **portfolio recovery edition, not the original source tree**. It is based on the science-fair demonstration APK. Its Unity serialized data and multimedia streams were recovered privately, and selected behaviors were reimplemented as readable C# examples. The original clinical training content and proprietary assets are not distributed. Unity compilation, VR hardware testing and full scene restoration remain pending. There is no APK download in this repository.
